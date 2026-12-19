@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Rahul",
+        "age": 21,
+        "roll_no": 101,
+        "marks": {
+            "Python": 90,
+            "Java": 85,
+            "DBMS": 80,
+            "Computer Networks": 75,
+            "Operating Systems": 90
+        }
+    },
+    {
+        "name": "Amit",
+        "age": 22,
+        "roll_no": 102,
+        "marks": {
+            "Python": 85,
+            "Java": 90,
+            "DBMS": 75,
+            "Computer Networks": 80,
+            "Operating Systems": 85
+        }
+    }
+]
